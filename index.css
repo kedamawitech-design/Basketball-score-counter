@@ -1,0 +1,25 @@
+
+p,h3 {
+    color: white;
+    font-family: Arial;
+}
+.big1c{
+    display: flex;
+    flex-direction: column;
+    width: 260px;
+    height: 200px;
+    padding: 10px 50px 30px 50px;
+    background-color: rgb(8, 13, 94);
+}
+.big2c{
+    display: flex;
+    justify-content: space-around;
+}
+#new-game-btn {
+    border: none;
+    padding: 10px;
+}
+.btnc{
+    margin-top: 10px;
+    text-align: center;
+}
