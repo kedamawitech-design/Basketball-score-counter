@@ -6,10 +6,7 @@ console.log(homeScore);
 
 let homeCount = 0
 let guestCount = 0
-function reset(){
-    homeCount = 0
-    guestCount = 0
-}
+
 homeScore.textContent = homeCount
 guestScore.textContent = guestCount
 
@@ -38,5 +35,10 @@ function incrementgBy3(){
     guestCount += 3
     guestScore.textContent = guestCount
 }
-
+function reset(){
+    homeCount = 0
+    guestCount = 0
+    homeScore.textContent = homeCount
+    guestScore.textContent = guestCount
+}
 
